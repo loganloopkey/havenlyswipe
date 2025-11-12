@@ -1,0 +1,47 @@
+[
+  {
+    "id": "s1",
+    "address": "101 1st Ave S, Saskatoon, SK",
+    "price": "$299,000",
+    "beds": 2,
+    "baths": 1,
+    "sqft": 850,
+    "images": [
+      "https://images.unsplash.com/photo-1560185127-6d7c3b7a7f3f?auto=format&fit=crop&w=1200&q=60"
+    ],
+    "agent": {
+      "name": "Ava Lee",
+      "email": "ava@havenly.test"
+    }
+  },
+  {
+    "id": "s2",
+    "address": "202 Broadway Ave, Saskatoon, SK",
+    "price": "$425,000",
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1400,
+    "images": [
+      "https://images.unsplash.com/photo-1493666438817-866a91353ca9?auto=format&fit=crop&w=1200&q=60"
+    ],
+    "agent": {
+      "name": "Marco Ruiz",
+      "email": "marco@havenly.test"
+    }
+  },
+  {
+    "id": "s3",
+    "address": "33 River Landing Blvd, Saskatoon, SK",
+    "price": "$799,000",
+    "beds": 4,
+    "baths": 3,
+    "sqft": 2200,
+    "images": [
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=60"
+    ],
+    "agent": {
+      "name": "Nia Khan",
+      "email": "nia@havenly.test"
+    }
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "name": "h-mobile",
+  "private": true,
+  "main": "node_modules/expo/AppEntry.js",
+  "dependencies": {
+    "expo": "~48.0.0",
+    "react": "18.2.0",
+    "react-native": "0.71.8",
+    "react-native-deck-swiper": "^2.0.5",
+    "firebase": "^9.22.0"
+  },
+  "scripts": {
+    "start": "expo start"
+  }
+}
