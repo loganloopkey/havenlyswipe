@@ -1,5 +1,7 @@
 # HavenlySwipe — Web + Mobile (Scaffold)
 
+**this project was implemented using a lot of AI**
+
 This archive contains a full scaffold for **HavenlySwipe** (Tinder-style house-browsing app),
 including:
 - Web app (React) using `react-tinder-card`
